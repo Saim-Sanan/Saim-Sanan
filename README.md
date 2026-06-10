@@ -60,6 +60,7 @@ Captures Quranic text from images and returns translation and audio recitation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/saim-sanan-34944524a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:saimsanan21@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://v0-mobile-engineer-portfolio.vercel.app/)
 
 ---
 
