@@ -1,67 +1,64 @@
-# Hi, I'm Saim Sanan 👋
+<div align="center">
 
-Mobile Engineer based in Peshawar, Pakistan — building production Android and Flutter applications.
+# Saim Sanan
 
-## 🚀 About Me
+### Penetration Tester · Application Security · Software Engineer
 
-- 3+ years delivering production mobile applications across education, fintech, government, and membership management domains
-- Currently working on **Brightzy** — a large-scale Android app with 400+ active paid users, live on Google Play Store
-- Experienced across the full mobile lifecycle: requirements gathering → architecture → development → Play Store deployment → maintenance
-- I use AI-assisted development (Cursor, Claude) as a core part of my workflow
+**Build securely. Test systematically. Improve continuously.**
 
-## 🛠️ Tech Stack
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6526?style=for-the-badge&logo=vercel&logoColor=white)](https://v0-saimsanan.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/saim-sanan-34944524a)
+[![Email](https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saimsanan21@gmail.com)
 
-**Mobile**
-Flutter • Dart • Kotlin • Android SDK • Jetpack Compose
+Peshawar, Pakistan · Open to on-site, remote and international opportunities
 
-**State Management**
-GetX • Bloc • Provider • Riverpod
-
-**Backend & APIs**
-REST APIs • Firebase • Laravel • WebSockets
-
-**Databases**
-MySQL • SQLite • Firebase Firestore • Realtime Database
-
-**Tools**
-Git • GitHub • Bitbucket • Play Store Publishing • Figma • Agile/Scrum
-
-## 📱 Featured Projects
-
-### Brightzy — Android App
-Large-scale modular Android application with 400+ active paid users.
-Built with Kotlin, Jetpack Compose, Unity integration, WebSockets, and REST APIs across 15+ modules.
-
-🔗 [Live on Google Play Store](https://play.google.com/store/apps/details?id=com.brightzy.app)
+</div>
 
 ---
 
-### SEMIS — Smart Education Management System
-Centralized multi-school platform serving parents, teachers, and administrators.
-Built with Flutter, Laravel, Firebase. Actively used by educational institutions in Peshawar.
+## About me
+
+Software Engineering graduate with experience in production web and mobile development, vulnerability assessment and API security testing. I combine an understanding of application architecture with security testing and practical remediation.
+
+| Application modules | Production applications | Academic CGPA |
+| :---: | :---: | :---: |
+| **15+** | **5+** | **3.41 / 4.00** |
+
+## Application security
+
+| Focus | Scope |
+| --- | --- |
+| Web & API testing | Frontend assessments, backend API testing, input validation, authentication and authorization |
+| Mobile security | Flutter and Android testing, authenticated requests, client-server communication and error handling |
+| VAPT | Vulnerability identification, validation, severity fundamentals and remediation |
+| Security foundations | OWASP Top 10, HTTP/HTTPS, TCP/IP, DNS, Linux and Windows |
+
+**Testing toolkit:** Postman · Burp Suite Community · Chrome DevTools · Nmap · Wireshark
+
+## Selected engineering projects
+
+| Project | Overview | Stack |
+| --- | --- | --- |
+| [**Brightzy**](https://github.com/Saim-Sanan/brightzy-android) | Production Android application; contributions across 15+ modules, authentication, purchases, analytics and real-time features | Kotlin, Compose, Firebase, WebSockets |
+| [**SEMIS**](https://github.com/Saim-Sanan/semis_v1) | Multi-school education management platform | Flutter, Laravel, Firebase, REST APIs |
+| [**Islamic Knowledge Companion**](https://github.com/Saim-Sanan/ikc_app) | Quran OCR, translation and audio recitation | Flutter, Python, Flask, OCR |
+| **Peshawar Services Club** | Membership management, facility booking, food ordering and events | Flutter, Laravel, Firebase |
+
+## Engineering stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Education
+
+**BS Software Engineering** — Institute of Management Sciences, Peshawar  
+2020–2024 · CGPA: 3.41/4.00
 
 ---
 
-### Peshawar Services Club App
-Membership management app with facility booking, food ordering, event management, and FCM notifications.
-Built with Flutter, Firebase, Laravel REST APIs. Published on Google Play Store.
+<div align="center">
 
----
+**Open to opportunities in VAPT, application security and software engineering.**
 
-### Islamic Knowledge Companion
-Final year project — Quran OCR app using Flutter, Python Flask, Tesseract, and EasyOCR.
-Captures Quranic text from images and returns translation and audio recitation.
+[Explore my portfolio](https://v0-saimsanan.vercel.app) · [Get in touch](mailto:saimsanan21@gmail.com)
 
-## 📊 GitHub Stats
-
-![Saim's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Saim-Sanan&show_icons=true&theme=default&hide_border=true)
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/saim-sanan-34944524a)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:saimsanan21@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://v0-mobile-engineer-portfolio.vercel.app/)
-
----
-
-*Open to remote Flutter and Android engineering roles*
+</div>
