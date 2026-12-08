@@ -20,9 +20,9 @@ Peshawar, Pakistan · Open to on-site, remote and international opportunities
 
 Software Engineering graduate with experience in production web and mobile development, vulnerability assessment and API security testing. I combine an understanding of application architecture with security testing and practical remediation.
 
-| Application modules | Production applications | Academic CGPA |
+| Application modules | Production applications | Brightzy paid users |
 | :---: | :---: | :---: |
-| **15+** | **5+** | **3.41 / 4.00** |
+| **15+** | **5+** | **1,000+** |
 
 ## Application security
 
